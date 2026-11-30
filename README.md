@@ -2,7 +2,7 @@
 
 **Дисципліна:** Методи та інструменти продуктової аналітики (Genesis)
 
-**Виконав:** Злотко Олекса, ІК-34
+**Виконав:** Злотко Олексій, ІК-34
 
 ## Дашборд Tableau Public
 
@@ -20,7 +20,7 @@
 
 ## Файли для резервної копії
 
-- `Lab3_Zlotko_IK-34_Final.twbx` — Tableau Packaged Workbook з екстрактом Hyper.
-- `Lab3_Zlotko_IK-34_Report_Final.pdf` — звіт лабораторної роботи.
+- `Lab3_Zlotko_IK-34.twbx` — Tableau Packaged Workbook з екстрактом Hyper.
+- `Lab3_Zlotko_IK-34.pdf` — звіт лабораторної роботи.
 
 Для локального перегляду відкрийте файл `.twbx` у Tableau Public Desktop. Опублікований дашборд доступний за посиланням вище.
